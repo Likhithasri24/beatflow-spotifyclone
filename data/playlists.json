@@ -1,0 +1,60 @@
+[
+  {
+    "id": "playlist-telugu",
+    "title": "Trending Telugu",
+    "description": "Blockbuster melodies and top hits from Tollywood.",
+    "cover": "/images/playlists/trending_telugu.svg",
+    "songIds": [
+      "tel-1",
+      "tel-2",
+      "tel-3",
+      "tel-4",
+      "tel-5",
+      "tel-6",
+      "tel-7"
+    ]
+  },
+  {
+    "id": "playlist-hindi",
+    "title": "Trending Hindi",
+    "description": "Fresh romantic tracks and mainstream Bollywood hits.",
+    "cover": "/images/playlists/trending_hindi.svg",
+    "songIds": [
+      "hin-1",
+      "hin-2",
+      "hin-3",
+      "hin-4",
+      "hin-5",
+      "hin-6",
+      "hin-7"
+    ]
+  },
+  {
+    "id": "playlist-english",
+    "title": "Trending English",
+    "description": "The biggest charts, pop records, and global sensations.",
+    "cover": "/images/playlists/trending_english.svg",
+    "songIds": [
+      "eng-1",
+      "eng-2",
+      "eng-3",
+      "eng-4",
+      "eng-5",
+      "eng-6"
+    ]
+  },
+  {
+    "id": "playlist-mix",
+    "title": "BeatFlow Made For You",
+    "description": "Custom mix of regional melodies and international pop.",
+    "cover": "/images/playlists/made_for_you.svg",
+    "songIds": [
+      "tel-1",
+      "hin-1",
+      "eng-1",
+      "tel-3",
+      "hin-4",
+      "eng-2"
+    ]
+  }
+]

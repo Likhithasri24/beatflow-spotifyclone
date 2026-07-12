@@ -1,0 +1,321 @@
+[
+  {
+    "id": "tel-1",
+    "title": "Samayama",
+    "artist": "Anurag Kulkarni",
+    "artistId": "telugu-anurag",
+    "album": "Hi Nanna",
+    "language": "Telugu",
+    "duration": 372,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    "cover": "/images/albums/hi_nanna.png",
+    "genre": "Melody",
+    "moods": [
+      "Focus",
+      "Night",
+      "Sunrise"
+    ]
+  },
+  {
+    "id": "tel-2",
+    "title": "Inkem Inkem Kaavaale",
+    "artist": "Sid Sriram",
+    "artistId": "telugu-sid",
+    "album": "Geetha Govindam",
+    "language": "Telugu",
+    "duration": 423,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    "cover": "/images/albums/geetha_govindam.png",
+    "genre": "Melody",
+    "moods": [
+      "Sunrise",
+      "Rain"
+    ]
+  },
+  {
+    "id": "tel-3",
+    "title": "Srivalli",
+    "artist": "Sid Sriram",
+    "artistId": "telugu-sid",
+    "album": "Pushpa",
+    "language": "Telugu",
+    "duration": 302,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    "cover": "/images/albums/pushpa.png",
+    "genre": "Mass",
+    "moods": [
+      "Workout",
+      "Night"
+    ]
+  },
+  {
+    "id": "tel-4",
+    "title": "Naatu Naatu",
+    "artist": "Rahul Sipligunj & Kaala Bhairava",
+    "artistId": "telugu-dsp",
+    "album": "RRR",
+    "language": "Telugu",
+    "duration": 502,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+    "cover": "/images/albums/rrr.png",
+    "genre": "Mass",
+    "moods": [
+      "Workout"
+    ]
+  },
+  {
+    "id": "tel-5",
+    "title": "Oh Sita Hey Rama",
+    "artist": "SP B Charan & Ramya Behara",
+    "artistId": "telugu-sid",
+    "album": "Sita Ramam",
+    "language": "Telugu",
+    "duration": 384,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+    "cover": "/images/albums/sita_ramam.png",
+    "genre": "Melody",
+    "moods": [
+      "Rain",
+      "Focus"
+    ]
+  },
+  {
+    "id": "tel-6",
+    "title": "Inthandham",
+    "artist": "SP B Charan",
+    "artistId": "telugu-sid",
+    "album": "Sita Ramam",
+    "language": "Telugu",
+    "duration": 570,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3",
+    "cover": "/images/albums/sita_ramam.png",
+    "genre": "Melody",
+    "moods": [
+      "Focus",
+      "Workout"
+    ]
+  },
+  {
+    "id": "tel-7",
+    "title": "Adiga Adiga",
+    "artist": "Sid Sriram",
+    "artistId": "telugu-sid",
+    "album": "Ninnu Kori",
+    "language": "Telugu",
+    "duration": 320,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3",
+    "cover": "/images/albums/ninu_kori.png",
+    "genre": "Melody",
+    "moods": [
+      "Rain",
+      "Night"
+    ]
+  },
+  {
+    "id": "hin-1",
+    "title": "Tum Hi Ho",
+    "artist": "Arijit Singh",
+    "artistId": "hindi-arijit",
+    "album": "Aashiqui 2",
+    "language": "Hindi",
+    "duration": 482,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3",
+    "cover": "/images/albums/aashiqui_2.png",
+    "genre": "Melody",
+    "moods": [
+      "Rain",
+      "Night"
+    ]
+  },
+  {
+    "id": "hin-2",
+    "title": "Pehle Bhi Main",
+    "artist": "Vishal Mishra",
+    "artistId": "hindi-arijit",
+    "album": "Animal",
+    "language": "Hindi",
+    "duration": 518,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3",
+    "cover": "/images/albums/animal.png",
+    "genre": "Melody",
+    "moods": [
+      "Focus",
+      "Night"
+    ]
+  },
+  {
+    "id": "hin-3",
+    "title": "Bekhayali",
+    "artist": "Sachet Tandon",
+    "artistId": "hindi-jubin",
+    "album": "Kabir Singh",
+    "language": "Hindi",
+    "duration": 372,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3",
+    "cover": "/images/albums/kabir_singh.png",
+    "genre": "Rock",
+    "moods": [
+      "Workout",
+      "Night"
+    ]
+  },
+  {
+    "id": "hin-4",
+    "title": "Chaleya",
+    "artist": "Arijit Singh & Shilpa Rao",
+    "artistId": "hindi-arijit",
+    "album": "Jawan",
+    "language": "Hindi",
+    "duration": 423,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3",
+    "cover": "/images/albums/jawan.png",
+    "genre": "Pop",
+    "moods": [
+      "Focus",
+      "Sunrise"
+    ]
+  },
+  {
+    "id": "hin-5",
+    "title": "Kesariya",
+    "artist": "Arijit Singh",
+    "artistId": "hindi-arijit",
+    "album": "Brahmāstra",
+    "language": "Hindi",
+    "duration": 302,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3",
+    "cover": "/images/albums/brahmastra.png",
+    "genre": "Melody",
+    "moods": [
+      "Sunrise",
+      "Rain"
+    ]
+  },
+  {
+    "id": "hin-6",
+    "title": "Apna Bana Le",
+    "artist": "Arijit Singh",
+    "artistId": "hindi-arijit",
+    "album": "Bhediya",
+    "language": "Hindi",
+    "duration": 502,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3",
+    "cover": "/images/albums/bhediya.png",
+    "genre": "Melody",
+    "moods": [
+      "Rain",
+      "Focus"
+    ]
+  },
+  {
+    "id": "hin-7",
+    "title": "Heeriye",
+    "artist": "Jasleen Royal & Arijit Singh",
+    "artistId": "hindi-arijit",
+    "album": "Heeriye",
+    "language": "Hindi",
+    "duration": 345,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3",
+    "cover": "/images/albums/heeriye.png",
+    "genre": "Pop",
+    "moods": [
+      "Sunrise",
+      "Night"
+    ]
+  },
+  {
+    "id": "eng-1",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "artistId": "english-ed",
+    "album": "Divide",
+    "language": "English",
+    "duration": 384,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3",
+    "cover": "/images/albums/divide.png",
+    "genre": "Pop",
+    "moods": [
+      "Workout",
+      "Sunrise"
+    ]
+  },
+  {
+    "id": "eng-2",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "artistId": "english-weeknd",
+    "album": "After Hours",
+    "language": "English",
+    "duration": 570,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3",
+    "cover": "/images/albums/after_hours.png",
+    "genre": "Synthpop",
+    "moods": [
+      "Night",
+      "Workout"
+    ]
+  },
+  {
+    "id": "eng-3",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "artistId": "english-dua",
+    "album": "Future Nostalgia",
+    "language": "English",
+    "duration": 482,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    "cover": "/images/albums/future_nostalgia.png",
+    "genre": "Disco",
+    "moods": [
+      "Workout"
+    ]
+  },
+  {
+    "id": "eng-4",
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "artistId": "english-taylor",
+    "album": "Midnights",
+    "language": "English",
+    "duration": 518,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    "cover": "/images/albums/midnights.png",
+    "genre": "Synthpop",
+    "moods": [
+      "Focus",
+      "Night"
+    ]
+  },
+  {
+    "id": "eng-5",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "artistId": "english-weeknd",
+    "album": "Harry's House",
+    "language": "English",
+    "duration": 372,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    "cover": "/images/albums/harrys_house.png",
+    "genre": "Pop",
+    "moods": [
+      "Sunrise",
+      "Focus"
+    ]
+  },
+  {
+    "id": "eng-6",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "artistId": "english-ed",
+    "album": "Divide",
+    "language": "English",
+    "duration": 423,
+    "src": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+    "cover": "/images/albums/divide.png",
+    "genre": "Pop",
+    "moods": [
+      "Workout",
+      "Night"
+    ]
+  }
+]

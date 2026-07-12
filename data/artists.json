@@ -1,0 +1,211 @@
+[
+  {
+    "id": "telugu-sid",
+    "name": "Sid Sriram",
+    "bio": "Acclaimed Carnatic vocalist and playback singer behind blockbuster Indian soundtracks.",
+    "avatar": "/images/artists/sid_sriram.png",
+    "genres": [
+      "Tollywood",
+      "Carnatic",
+      "Melody"
+    ]
+  },
+  {
+    "id": "telugu-anirudh",
+    "name": "Anirudh Ravichander",
+    "bio": "Sensation Indian composer known for high-octane background scores and mass beats.",
+    "avatar": "/images/artists/anirudh_ravichander.png",
+    "genres": [
+      "Tollywood",
+      "Mass",
+      "Electronic"
+    ]
+  },
+  {
+    "id": "telugu-dsp",
+    "name": "Devi Sri Prasad",
+    "bio": "Energetic music director and singer responsible for legendary dance hits.",
+    "avatar": "/images/artists/devi_sri_prasad.png",
+    "genres": [
+      "Tollywood",
+      "Dance",
+      "Folk"
+    ]
+  },
+  {
+    "id": "telugu-thaman",
+    "name": "Thaman S",
+    "bio": "Prolific music producer known for grand orchestral scores and heavy percussion beats.",
+    "avatar": "/images/artists/thaman_s.png",
+    "genres": [
+      "Tollywood",
+      "Mass",
+      "Orchestral"
+    ]
+  },
+  {
+    "id": "telugu-ram",
+    "name": "Ram Miriyala",
+    "bio": "Folk-fusion singer-songwriter bringing raw native Telugu sound to modern cinema.",
+    "avatar": "/images/artists/ram_miriyala.png",
+    "genres": [
+      "Folk",
+      "Indie",
+      "Tollywood"
+    ]
+  },
+  {
+    "id": "telugu-anurag",
+    "name": "Anurag Kulkarni",
+    "bio": "Deep classical playback singer lending powerful vocals to romantic melodies.",
+    "avatar": "/images/artists/anurag_kulkarni.png",
+    "genres": [
+      "Tollywood",
+      "Melody",
+      "Classical"
+    ]
+  },
+  {
+    "id": "hindi-arijit",
+    "name": "Arijit Singh",
+    "bio": "The definitive voice of modern Hindi romantic melodies and soulful ghazals.",
+    "avatar": "/images/artists/arijit_singh.png",
+    "genres": [
+      "Bollywood",
+      "Melody",
+      "Soulful"
+    ]
+  },
+  {
+    "id": "hindi-shreya",
+    "name": "Shreya Ghoshal",
+    "bio": "Four-time national award playback singer famous for her expressive vocal range.",
+    "avatar": "/images/artists/shreya_ghoshal.png",
+    "genres": [
+      "Bollywood",
+      "Classical",
+      "Melody"
+    ]
+  },
+  {
+    "id": "hindi-pritam",
+    "name": "Pritam",
+    "bio": "Hit-maker composer behind the most recognizable soundtracks of the last two decades.",
+    "avatar": "/images/artists/pritam.png",
+    "genres": [
+      "Bollywood",
+      "Pop",
+      "Rock"
+    ]
+  },
+  {
+    "id": "hindi-vishal",
+    "name": "Vishal-Shekhar",
+    "bio": "Dynamic duo bringing contemporary dance beats and indie rock to Hindi films.",
+    "avatar": "/images/artists/vishal_shekhar.png",
+    "genres": [
+      "Bollywood",
+      "Electronic",
+      "Pop"
+    ]
+  },
+  {
+    "id": "hindi-jubin",
+    "name": "Jubin Nautiyal",
+    "bio": "Indie-folk and playback vocalist beloved for his soft acoustic ballads.",
+    "avatar": "/images/artists/jubin_nautiyal.png",
+    "genres": [
+      "Bollywood",
+      "Acoustic",
+      "Indie"
+    ]
+  },
+  {
+    "id": "hindi-diljit",
+    "name": "Diljit Dosanjh",
+    "bio": "Global Punjabi icon delivering chart-busting bhangra fusion and urban pop.",
+    "avatar": "/images/artists/diljit_dosanjh.png",
+    "genres": [
+      "Punjabi",
+      "Pop",
+      "Bhangra"
+    ]
+  },
+  {
+    "id": "english-ed",
+    "name": "Ed Sheeran",
+    "bio": "Acoustic singer-songwriter behind record-breaking emotional love ballads.",
+    "avatar": "/images/artists/ed_sheeran.png",
+    "genres": [
+      "Pop",
+      "Acoustic",
+      "Folk"
+    ]
+  },
+  {
+    "id": "english-taylor",
+    "name": "Taylor Swift",
+    "bio": "Global songwriting icon blending country roots with electropop and alternative indie.",
+    "avatar": "/images/artists/taylor_swift.png",
+    "genres": [
+      "Pop",
+      "Indie",
+      "Synthpop"
+    ]
+  },
+  {
+    "id": "english-weeknd",
+    "name": "The Weeknd",
+    "bio": "R&B sensation producing dark cinematic synth-wave melodies.",
+    "avatar": "/images/artists/the_weeknd.png",
+    "genres": [
+      "R&B",
+      "Synthwave",
+      "Pop"
+    ]
+  },
+  {
+    "id": "english-dua",
+    "name": "Dua Lipa",
+    "bio": "Disco-pop singer delivering modern dance-groove party hits.",
+    "avatar": "/images/artists/dua_lipa.png",
+    "genres": [
+      "Pop",
+      "Disco",
+      "Dance"
+    ]
+  },
+  {
+    "id": "english-bruno",
+    "name": "Bruno Mars",
+    "bio": "Funk and soul icon known for retro choreographies and upbeat party grooves.",
+    "avatar": "/images/artists/bruno_mars.png",
+    "genres": [
+      "Funk",
+      "Soul",
+      "Pop"
+    ]
+  },
+  {
+    "id": "english-billie",
+    "name": "Billie Eilish",
+    "bio": "Alt-pop genius crafting quiet whispers and dark electronic sound designs.",
+    "avatar": "/images/artists/billie_eilish.png",
+    "genres": [
+      "Alt-Pop",
+      "Ambient",
+      "Indie"
+    ]
+  },
+  {
+    "id": "english-coldplay",
+    "name": "Coldplay",
+    "bio": "Stellar stadium rock band famous for atmospheric piano chords and pop anthems.",
+    "avatar": "/images/artists/coldplay.png",
+    "genres": [
+      "Rock",
+      "Piano",
+      "Alternative"
+    ]
+  }
+]
