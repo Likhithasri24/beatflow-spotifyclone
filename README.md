@@ -125,46 +125,6 @@ BeatFlow/
 
 ---
 
-# 🚀 Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/Likhithasri24/beatflow-spotify-clone.git
-```
-
-Go to the project directory:
-
-```bash
-cd beatflow-spotify-clone
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Start the development server:
-
-```bash
-npm run dev
-```
-
-Build for production:
-
-```bash
-npm run build
-```
-
-Preview production build:
-
-```bash
-npm run preview
-```
-
----
-
 # 🌐 Live Demo
 
 🎵 https://beatflow-spotifyclone.netlify.app/
